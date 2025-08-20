@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "62678797658",
+    "project_id": "map-c2d6c",
+    "storage_bucket": "map-c2d6c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:62678797658:android:aacc3fbce059dcc445f763",
+        "android_client_info": {
+          "package_name": "com.example.google_map"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDtk_in9Z7Iz50qIAhAZEU_qUsVGX-Z4A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
